@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual env
+.venv/
+
+# Envs
+.env
+.env.*
+
+# Pytest cache
+.pytest_cache/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Claude local overrides (not committed)
+CLAUDE.local.md
+.claude/settings.local.json
